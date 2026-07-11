@@ -1,0 +1,5 @@
+cluster,count,avg_lead_time,avg_nights,avg_adr,cancel_rate,pct_weekend,segment
+0,31564,56.314,3.079,105.681,0.274,1.0,Last-Minute Weekender
+1,36283,40.867,2.743,98.842,0.228,0.0,Advance Planner (Low Risk)
+2,39,72.154,2.385,73.799,0.333,0.538,High-Risk Early Booker
+3,18470,197.711,6.279,113.971,0.366,0.319,Premium Extended Stay
